@@ -72,10 +72,7 @@
           "members": [
             {
               "kind": "method",
-              "name": "_initializeDefaults",
-              "type": {
-                "text": "_initializeDefaults() => void"
-              }
+              "name": "_initializeDefaults"
             },
             {
               "kind": "field",
@@ -128,10 +125,7 @@
                   }
                 }
               ],
-              "description": "Registers the element with the browser under a tag name. Use a custom name to run this version alongside another version of `auro-card` on the same page.",
-              "type": {
-                "text": "register(name?: string = \"auro-card\") => void"
-              }
+              "description": "Registers the element with the browser under a tag name. Use a custom name to run this version alongside another version of `auro-card` on the same page."
             },
             {
               "kind": "field",
@@ -277,8 +271,7 @@
           },
           "tagName": "auro-card",
           "customElement": true,
-          "summary": "Card that groups an image, header, description, and call to action, and can act as a single link.",
-          "modulePath": "src/auro-card.js"
+          "summary": "Card that groups an image, header, description, and call to action, and can act as a single link."
         }
       ],
       "exports": [
@@ -294,20 +287,6 @@
     },
     {
       "kind": "javascript-module",
-      "path": "src/color-css.js",
-      "declarations": [],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "default",
-          "declaration": {
-            "module": "src/color-css.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
       "path": "src/hyperlinkVersion.js",
       "declarations": [],
       "exports": [
@@ -315,7 +294,7 @@
           "kind": "js",
           "name": "default",
           "declaration": {
-            "name": "8.0.7",
+            "name": "8.0.8",
             "module": "src/hyperlinkVersion.js"
           }
         }
@@ -341,34 +320,6 @@
       "path": "src/registered.js",
       "declarations": [],
       "exports": []
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/style-css.js",
-      "declarations": [],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "default",
-          "declaration": {
-            "module": "src/style-css.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/tokens-css.js",
-      "declarations": [],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "default",
-          "declaration": {
-            "module": "src/tokens-css.js"
-          }
-        }
-      ]
     }
   ]
 }
