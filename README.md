@@ -82,14 +82,14 @@ If your project can't process JS assets, use the pre-processed assets. Legacy br
 <pre class="language-html"><code class="language-html">&lt;auro-card&gt;
   &lt;img
     slot="image"
-    src="https://picsum.photos/300/200?random=0"
+    src="https://resource.alaskaair.net/-/media/Images/common-assets/destinations/360x360/HNL"
     alt=""/&gt;
   &lt;auro-header slot="header" level="2" display="500"&gt;Display card title here&lt;/auro-header&gt;
   &lt;p slot="description"&gt;
     Context goes here. Use this area to communicate more information to your users.
   &lt;/p&gt;
   &lt;div slot="cta"&gt;
-    &lt;auro-hyperlink href="/" type="nav" target="_blank"&gt;
+    &lt;auro-hyperlink href="https://www.alaskaair.com/en/flights-to-hawaii" type="nav" target="_blank"&gt;
       More info
     &lt;/auro-hyperlink&gt;
   &lt;/div&gt;

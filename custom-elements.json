@@ -8,7 +8,7 @@
       "declarations": [
         {
           "kind": "class",
-          "description": "A card that groups an image, a header, a description, and a call to action into one\nsummary of information, such as a destination, offer, or article teaser.\n\n**Key capabilities**\n- **Content areas**: Four named slots (`image`, `header`, `description`, and `cta`) hold\n  your own content.\n- **Clickable card**: Setting `href` makes the whole card a single link, built on\n  `<auro-hyperlink>` with its safe handling of URLs.\n- **Spacing options**: Set `variant` to `inset-content`, `inset-container`, or `inset-stretch`\n  to choose how padding is applied around the image and text.\n- **Border and alignment**: Add `border` for a thin border with rounded corners, and `center`\n  to center the text.\n\n**Example**\n```html\n<auro-card href=\"/destinations/hawaii\" border>\n  <img slot=\"image\" src=\"hawaii.jpg\" alt=\"A beach in Hawaii\" />\n  <span slot=\"header\">Hawaii</span>\n  <span slot=\"description\">Fly nonstop from the West Coast.</span>\n</auro-card>\n```",
+          "description": "A card that groups an image, a header, a description, and a call to action into one\nsummary of information, such as a destination, offer, or article teaser.\n\n**Key capabilities**\n- **Content areas**: Four named slots (`image`, `header`, `description`, and `cta`) hold\n  your own content.\n- **Clickable card**: Setting `href` makes the whole card a single link, built on\n  `<auro-hyperlink>` with its safe handling of URLs.\n- **Spacing options**: Set `variant` to `inset-content`, `inset-container`, or `inset-stretch`\n  to choose how padding is applied around the image and text.\n- **Border and alignment**: Add `border` for a thin border with rounded corners, and `center`\n  to center the text.\n\n**Example**\n```html\n<auro-card href=\"https://www.alaskaair.com/en/flights-to-hawaii\" border>\n  <img slot=\"image\" src=\"https://resource.alaskaair.net/-/media/Images/common-assets/destinations/360x360/HNL\" alt=\"Waikiki Beach and Diamond Head in Honolulu\" />\n  <span slot=\"header\">Hawaii</span>\n  <span slot=\"description\">Fly nonstop from the West Coast.</span>\n</auro-card>\n```",
           "name": "AuroCard",
           "cssProperties": [
             {
@@ -54,19 +54,23 @@
           "slots": [
             {
               "description": "A call to action, such as a button or link, shown below the description. When the card is taller than its content, such as in a row of cards, it moves to the bottom so calls to action line up.",
-              "name": "cta"
+              "name": "cta",
+              "category": "ui"
             },
             {
               "description": "Supporting text shown below the header.",
-              "name": "description"
+              "name": "description",
+              "category": "ui"
             },
             {
               "description": "The card's heading text.",
-              "name": "header"
+              "name": "header",
+              "category": "ui"
             },
             {
               "description": "An image for the top of the card. An `<img>` fills the full width of the card.",
-              "name": "image"
+              "name": "image",
+              "category": "ui"
             }
           ],
           "members": [
@@ -294,7 +298,7 @@
           "kind": "js",
           "name": "default",
           "declaration": {
-            "name": "8.0.8",
+            "name": "8.0.9",
             "module": "src/hyperlinkVersion.js"
           }
         }
