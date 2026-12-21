@@ -31,8 +31,8 @@ import tokensCss from "./styles/tokens.scss";
  *
  * **Example**
  * ```html
- * <auro-card href="/destinations/hawaii" border>
- *   <img slot="image" src="hawaii.jpg" alt="A beach in Hawaii" />
+ * <auro-card href="https://www.alaskaair.com/en/flights-to-hawaii" border>
+ *   <img slot="image" src="https://resource.alaskaair.net/-/media/Images/common-assets/destinations/360x360/HNL" alt="Waikiki Beach and Diamond Head in Honolulu" />
  *   <span slot="header">Hawaii</span>
  *   <span slot="description">Fly nonstop from the West Coast.</span>
  * </auro-card>
@@ -43,10 +43,10 @@ import tokensCss from "./styles/tokens.scss";
  *
  * @attr {'inset-content' | 'inset-container' | 'inset-stretch'} variant - Sets how padding is applied. Use `inset-content` to pad the text and leave the image edge to edge, `inset-container` to pad the whole card, image included, or `inset-stretch` to let the image and text reach the left and right edges, with space above the image and below the text. Without a value, the card adds no extra left, right, or top padding. When `href` is set, the text always gets left and right padding, even with `inset-stretch`.
  *
- * @slot image - An image for the top of the card. An `<img>` fills the full width of the card.
- * @slot header - The card's heading text.
- * @slot description - Supporting text shown below the header.
- * @slot cta - A call to action, such as a button or link, shown below the description. When the card is taller than its content, such as in a row of cards, it moves to the bottom so calls to action line up.
+ * @slot image - An image for the top of the card. An `<img>` fills the full width of the card. {@category ui}
+ * @slot header - The card's heading text. {@category ui}
+ * @slot description - Supporting text shown below the header. {@category ui}
+ * @slot cta - A call to action, such as a button or link, shown below the description. When the card is taller than its content, such as in a row of cards, it moves to the bottom so calls to action line up. {@category ui}
  * @csspart content - The container that holds the header, description, and cta slots.
  * @csspart link - The [`auro-hyperlink`](https://auro.alaskaair.com/components/auro/hyperlink/api#link) that wraps the whole card. Only present when `href` is set. {@relevantWhen href}
  * @csspart imageWrapper - The container around the image slot.

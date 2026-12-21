@@ -15,8 +15,8 @@ summary of information, such as a destination, offer, or article teaser.
 
 **Example**
 ```html
-<auro-card href="/destinations/hawaii" border>
-  <img slot="image" src="hawaii.jpg" alt="A beach in Hawaii" />
+<auro-card href="https://www.alaskaair.com/en/flights-to-hawaii" border>
+  <img slot="image" src="https://resource.alaskaair.net/-/media/Images/common-assets/destinations/360x360/HNL" alt="Waikiki Beach and Diamond Head in Honolulu" />
   <span slot="header">Hawaii</span>
   <span slot="description">Fly nonstop from the West Coast.</span>
 </auro-card>
@@ -43,12 +43,12 @@ summary of information, such as a destination, offer, or article teaser.
 
 ### Slots
 
-| Name        | Description                                                                                                                                                                                      |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| cta         | A call to action, such as a button or link, shown below the description. When the card is taller than its content, such as in a row of cards, it moves to the bottom so calls to action line up. |
-| description | Supporting text shown below the header.                                                                                                                                                          |
-| header      | The card's heading text.                                                                                                                                                                         |
-| image       | An image for the top of the card. An `<img>` fills the full width of the card.                                                                                                                   |
+| Name        | Category | Description                                                                                                                                                                                      |
+| ----------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| cta         | ui       | A call to action, such as a button or link, shown below the description. When the card is taller than its content, such as in a row of cards, it moves to the bottom so calls to action line up. |
+| description | ui       | Supporting text shown below the header.                                                                                                                                                          |
+| header      | ui       | The card's heading text.                                                                                                                                                                         |
+| image       | ui       | An image for the top of the card. An `<img>` fills the full width of the card.                                                                                                                   |
 
 ### CSS shadow parts
 
