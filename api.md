@@ -17,8 +17,8 @@ summary of information, such as a destination, offer, or article teaser.
   to center the text.
 
 **Example**
-<pre class="language-html"><code class="language-html">&lt;auro-card href="/destinations/hawaii" border&gt;
-  &lt;img slot="image" src="hawaii.jpg" alt="A beach in Hawaii" /&gt;
+<pre class="language-html"><code class="language-html">&lt;auro-card href="https://www.alaskaair.com/en/flights-to-hawaii" border&gt;
+  &lt;img slot="image" src="https://resource.alaskaair.net/-/media/Images/common-assets/destinations/360x360/HNL" alt="Waikiki Beach and Diamond Head in Honolulu" /&gt;
   &lt;span slot="header"&gt;Hawaii&lt;/span&gt;
   &lt;span slot="description"&gt;Fly nonstop from the West Coast.&lt;/span&gt;
 &lt;/auro-card&gt;</code></pre>
@@ -44,12 +44,12 @@ summary of information, such as a destination, offer, or article teaser.
 
 ### Slots
 
-| Name        | Description                                                                                                                                                                                      |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| cta         | A call to action, such as a button or link, shown below the description. When the card is taller than its content, such as in a row of cards, it moves to the bottom so calls to action line up. |
-| description | Supporting text shown below the header.                                                                                                                                                          |
-| header      | The card's heading text.                                                                                                                                                                         |
-| image       | An image for the top of the card. An `<img>` fills the full width of the card.                                                                                                                   |
+| Name        | Category | Description                                                                                                                                                                                      |
+| ----------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| cta         | ui       | A call to action, such as a button or link, shown below the description. When the card is taller than its content, such as in a row of cards, it moves to the bottom so calls to action line up. |
+| description | ui       | Supporting text shown below the header.                                                                                                                                                          |
+| header      | ui       | The card's heading text.                                                                                                                                                                         |
+| image       | ui       | An image for the top of the card. An `<img>` fills the full width of the card.                                                                                                                   |
 
 ### CSS shadow parts
 
@@ -70,6 +70,8 @@ summary of information, such as a destination, offer, or article teaser.
 | --ds-auro-card-border-color     | Color of the card's border, which shows when `border` is set. A card with `href` also uses it for the outline around the card.            |
 | --ds-auro-card-background-color | Color behind the card's content. Cards with `border` or `href` use the theme's surface color by default, and other cards are transparent. |
 <!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
+<!-- The below content is automatically added from ./../docs/pages/examples.md -->
 
 ## Basic
 
@@ -78,16 +80,16 @@ summary of information, such as a destination, offer, or article teaser.
 <!-- The below content is automatically added from ./../apiExamples/basic.html -->
 <auro-card>
 <img
-      slot="image"
-      src="https://picsum.photos/300/200?random=0"
-      alt=""/>
+    slot="image"
+    src="https://resource.alaskaair.net/-/media/Images/common-assets/destinations/360x360/HNL"
+    alt=""/>
 <auro-header slot="header" level="2" display="500">Display card title here</auro-header>
 <p slot="description">
-      Context goes here. Use this area to communicate more information to your users.
+    Context goes here. Use this area to communicate more information to your users.
 </p>
 <div slot="cta">
-<auro-hyperlink href="/" type="nav" target="_blank">
-        More info
+<auro-hyperlink href="https://www.alaskaair.com/en/flights-to-hawaii" type="nav" target="_blank">
+      More info
 </auro-hyperlink>
 </div>
 </auro-card>
@@ -97,18 +99,17 @@ summary of information, such as a destination, offer, or article teaser.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/basic.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-card&gt;
   &lt;img
     slot="image"
-    src="https://picsum.photos/300/200?random=0"
+    src="https://resource.alaskaair.net/-/media/Images/common-assets/destinations/360x360/HNL"
     alt=""/&gt;
   &lt;auro-header slot="header" level="2" display="500"&gt;Display card title here&lt;/auro-header&gt;
   &lt;p slot="description"&gt;
     Context goes here. Use this area to communicate more information to your users.
   &lt;/p&gt;
   &lt;div slot="cta"&gt;
-    &lt;auro-hyperlink href="/" type="nav" target="_blank"&gt;
+    &lt;auro-hyperlink href="https://www.alaskaair.com/en/flights-to-hawaii" type="nav" target="_blank"&gt;
       More info
     &lt;/auro-hyperlink&gt;
   &lt;/div&gt;
@@ -163,7 +164,6 @@ Add the `border` attribute to draw a thin border with rounded corners around the
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/bordered.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/bordered.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div style="display: flex; justify-content: flex-start; flex-wrap: wrap; gap: 4rem;"&gt;
   &lt;auro-card variant="inset-container" style="max-width: 300px" border&gt;
     &lt;img
@@ -208,67 +208,67 @@ Add the `center` attribute to center the text. To center the image and call to a
 <!-- The below content is automatically added from ../apiExamples/center.html -->
 <div>
 <!--
-      Small image option
-    -->
+    Small image option
+  -->
 <auro-card
-      center
-      style="
-        justify-content:center;
-        align-items:center;
-        width: 350px;
-      ">
+    center
+    style="
+      justify-content:center;
+      align-items:center;
+      width: 350px;
+    ">
 <img
-        slot="image"
-        src="https://picsum.photos/300/100?random=1"
-        alt="Random insert 0"
-        style="max-width: 200px; overflow: hidden; width: unset; margin: 0 auto;"
-      />
+      slot="image"
+      src="https://picsum.photos/300/100?random=1"
+      alt="Random insert 0"
+      style="max-width: 200px; overflow: hidden; width: unset; margin: 0 auto;"
+    />
 <auro-header slot="header" level="2" display="500" style="max-width: 250px;">Centered content</auro-header>
 <p slot="description" style="max-width: 250px;">
-        This is centered description content. Also, notice the CTA and image are
-        centered.
+      This is centered description content. Also, notice the CTA and image are
+      centered.
 </p>
 <auro-hyperlink href="/" type="nav" target="_blank" slot="cta">
-        More info
+      More info
 </auro-hyperlink>
 </auro-card>
 <!--
-      Avatar image option
-    -->
+    Avatar image option
+  -->
 <auro-card style="max-width: 250px;" center>
 <auro-avatar slot="image" code="pdx" ariaVisible alt="iconic image of Portland, OR"></auro-avatar>
 <auro-header slot="header" level="2" display="500">
-        Header
+      Header
 </auro-header>
 <p slot="description">
-        Context goes here. Describe the page this card represents.
+      Context goes here. Describe the page this card represents.
 </p>
 <auro-hyperlink href="/" type="nav" target="_blank" slot="cta">
-        More info
+      More info
 </auro-hyperlink>
 </auro-card>
 <!--
-      Icon size image option using variant="inset-container"
-    -->
+    Icon size image option using variant="inset-container"
+  -->
 <auro-card
-      center
-      style="max-width: 280px;"
-      variant="inset-container">
+    center
+    style="max-width: 280px;"
+    variant="inset-container">
 <auro-icon
-        slot="image"
-        category="interface"
-        name="qr-code-stroke"
-        customColor
-        style="color: var(--ds-color-brand-breeze-400, #00cff0);">
+      slot="image"
+      category="interface"
+      name="qr-code-stroke"
+      customColor
+      style="color: var(--ds-color-brand-breeze-400, #00cff0);">
 </auro-icon>
 <auro-header slot="header" level="2" display="500">
-        Card title
+      Card title
 </auro-header>
 <p slot="description">
-        Context goes here. Describe the page this card represents.
+      Context goes here. Describe the page this card represents.
 </p>
 <auro-hyperlink href="/" type="nav" target="_blank" slot="cta">
-        More info
+      More info
 </auro-hyperlink>
 </auro-card>
 </div>
@@ -278,7 +278,6 @@ Add the `center` attribute to center the text. To center the image and call to a
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/center.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/center.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div&gt;
   &lt;!--
     Small image option
@@ -429,7 +428,6 @@ The third example places a QR code icon in the `image` slot and uses `variant="i
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/navigation.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/navigation.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div style="display: flex; justify-content: flex-start; flex-wrap: wrap; gap: 1.8rem;"&gt;
   &lt;!-- --&gt;
   &lt;!-- baseline navigation style auro-card --&gt;
@@ -544,7 +542,6 @@ The following examples use the `inset-container` and `inset-content` variants. U
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/inset.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/inset.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div style="display: flex; justify-content: flex-start; flex-wrap: wrap; gap: 4rem;"&gt;
   &lt;auro-card variant="inset-container" style="max-width: 300px"&gt;
     &lt;img
@@ -592,70 +589,70 @@ Note that this example also uses a `style` tag to set most of the styles. This s
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=../apiExamples/typography-cards.html) -->
 <!-- The below content is automatically added from ../apiExamples/typography-cards.html -->
 <style>
-    .complex-card-wrapper {
-      display: flex;
-      padding: var(--ds-size-400, 2rem);
-    }
-    .white-card-example {
-      background: var(--ds-color-background-lightest, #ffffff);
-    }
-    .blue-card-example {
-      background: var(--ds-color-background-darker, #01426a);
-      color: var(--ds-color-text-primary-inverse, #ffffff);
-    }
-    .white-card-example,
-    .blue-card-example {
-      flex: 1;
-      padding: var(--ds-size-400, 2rem) var(--ds-size-300, 1.5rem);
-    }
-    .white-card-example::part(content),
-    .blue-card-example::part(content) {
-      padding: var(--ds-size-400, 2rem) var(--ds-size-600, 3rem) 0;
-    }
-    .white-card-example::part(cta),
-    .blue-card-example::part(cta) {
-      display: flex;
-      justify-content: center;
-    }
-    .white-card-example::part(header),
-    .blue-card-example::part(header) {
-      font-size: var(--ds-size-300, 1.5rem);
-    }
+  .complex-card-wrapper {
+    display: flex;
+    padding: var(--ds-size-400, 2rem);
+  }
+  .white-card-example {
+    background: var(--ds-color-background-lightest, #ffffff);
+  }
+  .blue-card-example {
+    background: var(--ds-color-background-darker, #01426a);
+    color: var(--ds-color-text-primary-inverse, #ffffff);
+  }
+  .white-card-example,
+  .blue-card-example {
+    flex: 1;
+    padding: var(--ds-size-400, 2rem) var(--ds-size-300, 1.5rem);
+  }
+  .white-card-example::part(content),
+  .blue-card-example::part(content) {
+    padding: var(--ds-size-400, 2rem) var(--ds-size-600, 3rem) 0;
+  }
+  .white-card-example::part(cta),
+  .blue-card-example::part(cta) {
+    display: flex;
+    justify-content: center;
+  }
+  .white-card-example::part(header),
+  .blue-card-example::part(header) {
+    font-size: var(--ds-size-300, 1.5rem);
+  }
 </style>
 <div
-    class="complex-card-wrapper"
-  >
+  class="complex-card-wrapper"
+>
 <auro-card
-      class="white-card-example"
-    >
+    class="white-card-example"
+  >
 <auro-header slot="header" level="2" display="500" style="margin-top: -1rem; display: inline-block">
-        Seattle, WA (SEA) to<br>
-        Los Angeles (LAX)
+      Seattle, WA (SEA) to<br>
+      Los Angeles (LAX)
 </auro-header>
 <p slot="description">
-        Los Angeles is a sprawling Southern California city and the center of
-        the nation's film and television industry.
+      Los Angeles is a sprawling Southern California city and the center of
+      the nation's film and television industry.
 </p>
 <div slot="cta">
 <auro-hyperlink type="cta" href="/">
-          Book a flight
+        Book a flight
 </auro-hyperlink>
 </div>
 </auro-card>
 <auro-card
-      class="blue-card-example"
-    >
+    class="blue-card-example"
+  >
 <auro-header slot="header" level="2" display="500" style="margin-top: -1rem; display: inline-block">
-        Seattle, WA (SEA) to<br>
-        Los Angeles (LAX)
+      Seattle, WA (SEA) to<br>
+      Los Angeles (LAX)
 </auro-header>
 <p slot="description">
-        Los Angeles is a sprawling Southern California city and the center of
-        the nation's film and television industry.
+      Los Angeles is a sprawling Southern California city and the center of
+      the nation's film and television industry.
 </p>
 <div slot="cta">
 <auro-hyperlink type="cta" href="/" ondark>
-          Book a flight
+        Book a flight
 </auro-hyperlink>
 </div>
 </auro-card>
@@ -666,7 +663,6 @@ Note that this example also uses a `style` tag to set most of the styles. This s
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/typography-cards.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/typography-cards.html -->
-
 <pre class="language-html"><code class="language-html">&lt;style&gt;
   .complex-card-wrapper {
     display: flex;
@@ -753,7 +749,7 @@ This requires no extra configuration: place the cards in a CSS `grid` or `flex` 
 <img slot="image" src="https://picsum.photos/300/200?random=10" alt=""/>
 <auro-header slot="header" level="2" display="500">Let's go somewhere</auro-header>
 <p slot="description">
-        Airplanes, those marvels of modern engineering, have revolutionized the way we explore the world.
+      Airplanes, those marvels of modern engineering, have revolutionized the way we explore the world.
 </p>
 <div slot="cta">
 <auro-hyperlink href="/" type="nav" target="_blank">Click me now</auro-hyperlink>
@@ -763,7 +759,7 @@ This requires no extra configuration: place the cards in a CSS `grid` or `flex` 
 <img slot="image" src="https://picsum.photos/300/200?random=11" alt=""/>
 <auro-header slot="header" level="2" display="500">We're going to Mars!</auro-header>
 <p slot="description">
-        Airplanes, those marvels of modern engineering, have revolutionized the way we explore the world. From the moment the Wright brothers achieved the first powered flight in 1903, aviation has soared to incredible heights, shrinking our globe and connecting distant lands with unprecedented speed.
+      Airplanes, those marvels of modern engineering, have revolutionized the way we explore the world. From the moment the Wright brothers achieved the first powered flight in 1903, aviation has soared to incredible heights, shrinking our globe and connecting distant lands with unprecedented speed.
 </p>
 <div slot="cta">
 <auro-hyperlink href="/" type="nav" target="_blank">Click me now</auro-hyperlink>
@@ -773,7 +769,7 @@ This requires no extra configuration: place the cards in a CSS `grid` or `flex` 
 <img slot="image" src="https://picsum.photos/300/200?random=12" alt=""/>
 <auro-header slot="header" level="2" display="500">We're going to Venus!</auro-header>
 <p slot="description">
-        Airplanes, those marvels of modern engineering, have revolutionized the way we explore the world.
+      Airplanes, those marvels of modern engineering, have revolutionized the way we explore the world.
 </p>
 <div slot="cta">
 <auro-hyperlink href="/" type="nav" target="_blank">Click me now</auro-hyperlink>
@@ -783,7 +779,7 @@ This requires no extra configuration: place the cards in a CSS `grid` or `flex` 
 <img slot="image" src="https://picsum.photos/300/200?random=13" alt=""/>
 <auro-header slot="header" level="2" display="500">Let's take a trip</auro-header>
 <p slot="description">
-        Airplanes, those marvels of modern engineering, have revolutionized the way we explore the world. From the moment the Wright brothers achieved the first powered flight in 1903, aviation has soared to incredible heights.
+      Airplanes, those marvels of modern engineering, have revolutionized the way we explore the world. From the moment the Wright brothers achieved the first powered flight in 1903, aviation has soared to incredible heights.
 </p>
 <div slot="cta">
 <auro-hyperlink href="/" type="nav" target="_blank">Click me now</auro-hyperlink>
@@ -796,7 +792,6 @@ This requires no extra configuration: place the cards in a CSS `grid` or `flex` 
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/grid.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/grid.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem;"&gt;
   &lt;auro-card border variant="inset-content"&gt;
     &lt;img slot="image" src="https://picsum.photos/300/200?random=10" alt=""/&gt;
@@ -849,9 +844,9 @@ Restyle the component by changing the values of the following tokens.
 <!-- Remove section if component does not have any component specific tokens -->
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
 <!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
-
 <pre class="language-scss"><code class="language-scss">:host {
   --ds-auro-card-border-color: transparent;
   --ds-auro-card-background-color: transparent;
 }</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:END -->

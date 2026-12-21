@@ -1,7 +1,7 @@
 <!--
  THIS PAGE'S CONTENT SHOULD BE KEPT MINIMAL.
  ONLY ADD EXAMPLES THAT ARE TRULY NECESSARY FOR THE INDEX PAGE — THE BASIC EXAMPLE IS USUALLY ENOUGH.
- ALL OTHER EXAMPLES SHOULD GO IN THE API DOCUMENTATION.
+ ALL OTHER EXAMPLES SHOULD GO IN docs/pages/examples.md.
 -->
 
 # Card
@@ -43,14 +43,14 @@ Set a `width` or `max-width` to control the card's size and how the text wraps.
 <auro-card>
 <img
       slot="image"
-      src="https://picsum.photos/300/200?random=0"
+      src="https://resource.alaskaair.net/-/media/Images/common-assets/destinations/360x360/HNL"
       alt=""/>
 <auro-header slot="header" level="2" display="500">Display card title here</auro-header>
 <p slot="description">
       Context goes here. Use this area to communicate more information to your users.
 </p>
 <div slot="cta">
-<auro-hyperlink href="/" type="nav" target="_blank">
+<auro-hyperlink href="https://www.alaskaair.com/en/flights-to-hawaii" type="nav" target="_blank">
         More info
 </auro-hyperlink>
 </div>
@@ -65,14 +65,14 @@ Set a `width` or `max-width` to control the card's size and how the text wraps.
 <pre class="language-html"><code class="language-html">&lt;auro-card&gt;
   &lt;img
     slot="image"
-    src="https://picsum.photos/300/200?random=0"
+    src="https://resource.alaskaair.net/-/media/Images/common-assets/destinations/360x360/HNL"
     alt=""/&gt;
   &lt;auro-header slot="header" level="2" display="500"&gt;Display card title here&lt;/auro-header&gt;
   &lt;p slot="description"&gt;
     Context goes here. Use this area to communicate more information to your users.
   &lt;/p&gt;
   &lt;div slot="cta"&gt;
-    &lt;auro-hyperlink href="/" type="nav" target="_blank"&gt;
+    &lt;auro-hyperlink href="https://www.alaskaair.com/en/flights-to-hawaii" type="nav" target="_blank"&gt;
       More info
     &lt;/auro-hyperlink&gt;
   &lt;/div&gt;
